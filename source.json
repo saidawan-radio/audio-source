@@ -10249,10 +10249,54 @@
             "document_id": 5798449653418566689,
             "github_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/musics/466_saidaWan_Hasan-Zirak_20261202-1114.mp3.opus",
             "cover_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/covers/466.jpg"
+        },
+        "467": {
+            "id": "467",
+            "title": "بەڵای زوڵف",
+            "performer": "Darya Kakaie",
+            "duration": 220,
+            "date": "20261213-1903",
+            "author_name": "Mohsen",
+            "channel": {
+                "id": 1917238138,
+                "username": "saidaWan",
+                "name": "سەیدەوان"
+            },
+            "msg_id": "694",
+            "message": "خاڵی‌نییە ڕەشماری دووزوڵفت لەبەڵایێ\nحەڵقەی شەڕییان بەستووە هەر یێکە لە لایێ\n\nعاشق دڵی نایێ لە دڵارامی جودا بێ\nئەڵبەت کە دڵارامی لەوێ بێ، دڵی نایێ\nنالی\n~>\nدەریا کاکەیی",
+            "filename": "467_saidaWan_Darya-Kakaie_20261213-1903.m4a",
+            "mime_type": "audio/mp4",
+            "edit_date": "20261213-2112",
+            "size": 2,
+            "document_id": 5787254950010561060,
+            "github_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/musics/467_saidaWan_Darya-Kakaie_20261213-1903.m4a.opus",
+            "cover_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/covers/467.jpg"
+        },
+        "468": {
+            "id": "468",
+            "title": "ڕۆحی لێم عاجزە",
+            "performer": "عەتا قەرەداغی",
+            "duration": 312,
+            "date": "20261214-2057",
+            "author_name": "Mehran",
+            "channel": {
+                "id": 1917238138,
+                "username": "saidaWan",
+                "name": "سەیدەوان"
+            },
+            "msg_id": "695",
+            "message": "ڕۆحی خۆم لێم عاجزە دایم \nکە وا زاری ئەکا\nئای چ بێزارە لە خۆی \nفەریادی بیماری ئەکا\nهەر شەوێ وەعدەی ویسالت بێ \nهەتا ڕۆژ ناسرەوم\nلەیلەتولقەدرە هەموو کەس \nحەز بە بێداری ئەکا\nدڵ لە قاپی تۆیە داییم \nهەر کەسێ بێ دێتە لای\nهەر غەریبێ کەس نەناسێ \nمەیلی هوشیاری ئەکا\nچاوەکەت بۆ قەتڵی ئێمە \nهیچ کە ئەندێشەی نییە\nحاکمێ مەست بێ هەمیشە \nمەیلی غەداری ئەکا\nعیللەتی بێ ئیلتیفاتی تۆیە \nناڵەی سۆزشم\nباعیسی شەرمی گوڵە \nبولبول کە وا زاری ئەکا",
+            "filename": "468_saidaWan_20261214-2057.mp3",
+            "mime_type": "audio/mpeg",
+            "edit_date": "20261215-0626",
+            "size": 13,
+            "document_id": 5900101075364486736,
+            "github_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/musics/468_saidaWan_20261214-2057.mp3.opus",
+            "cover_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/covers/468.jpg"
         }
     },
     "general_info": {
-        "total_duration": 143725,
-        "last_downloaded_internal_id": 466
+        "total_duration": 144257,
+        "last_downloaded_internal_id": 468
     }
 }
