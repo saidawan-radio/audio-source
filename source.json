@@ -10293,10 +10293,32 @@
             "document_id": 5900101075364486736,
             "github_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/musics/468_saidaWan_20261214-2057.mp3.opus",
             "cover_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/covers/468.jpg"
+        },
+        "469": {
+            "id": "469",
+            "title": "شەوی یەلدا",
+            "performer": "Adnan Karim",
+            "duration": 384,
+            "date": "20261221-1600",
+            "author_name": "Mohsen",
+            "channel": {
+                "id": 1917238138,
+                "username": "saidaWan",
+                "name": "سەیدەوان"
+            },
+            "msg_id": "696",
+            "message": "شەوی یەلدایە، یا دەیجورە ئەمشەو\nکە دیدەم دوور لە تۆ بێنوورە ئەمشەو؟\nدڵم وەک حاکمی مەعزوولە، قوربان\nخەڵاتی وەسڵی تۆی مەنزوورە ئەمشەو\nنالی\n~>\nعەدنان کەریم",
+            "filename": "469_saidaWan_Adnan-Karim_20261221-1600.mp3",
+            "mime_type": "audio/mpeg",
+            "edit_date": "20261221-1610",
+            "size": 7,
+            "document_id": 5857391950637835503,
+            "github_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/musics/469_saidaWan_Adnan-Karim_20261221-1600.mp3.opus",
+            "cover_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/covers/469.jpg"
         }
     },
     "general_info": {
-        "total_duration": 144257,
-        "last_downloaded_internal_id": 468
+        "total_duration": 144641,
+        "last_downloaded_internal_id": 469
     }
 }
