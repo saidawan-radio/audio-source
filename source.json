@@ -10315,10 +10315,54 @@
             "document_id": 5857391950637835503,
             "github_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/musics/469_saidaWan_Adnan-Karim_20261221-1600.mp3.opus",
             "cover_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/covers/469.jpg"
+        },
+        "470": {
+            "id": "470",
+            "title": "Magri",
+            "performer": "Bijan Kamkar",
+            "duration": 324,
+            "date": "20261226-1319",
+            "author_name": "Mehran",
+            "channel": {
+                "id": 1917238138,
+                "username": "saidaWan",
+                "name": "سەیدەوان"
+            },
+            "msg_id": "697",
+            "message": "",
+            "filename": "470_saidaWan_Magri_Bijan-Kamkar_20261226-1319.mp3",
+            "mime_type": "audio/mpeg",
+            "edit_date": "20261226-2032",
+            "size": 14,
+            "document_id": 5873112149416484697,
+            "github_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/musics/470_saidaWan_Magri_Bijan-Kamkar_20261226-1319.mp3.opus",
+            "cover_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/covers/470.jpg"
+        },
+        "471": {
+            "id": "471",
+            "title": "Don't Cry",
+            "performer": "Kamkar Ensemble",
+            "duration": 0,
+            "date": "20261226-1416",
+            "author_name": "Mehran",
+            "channel": {
+                "id": 1917238138,
+                "username": "saidaWan",
+                "name": "سەیدەوان"
+            },
+            "msg_id": "698",
+            "message": "",
+            "filename": "471_saidaWan_Don-t-Cry_Kamkar-Ensemble_20261226-1416.m4a",
+            "mime_type": "audio/mp4",
+            "edit_date": "20261226-1416",
+            "size": 6,
+            "document_id": 5913690738436087084,
+            "github_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/musics/471_saidaWan_Don-t-Cry_Kamkar-Ensemble_20261226-1416.m4a.opus",
+            "cover_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/covers/471.jpg"
         }
     },
     "general_info": {
-        "total_duration": 144641,
-        "last_downloaded_internal_id": 469
+        "total_duration": 144965,
+        "last_downloaded_internal_id": 471
     }
 }
