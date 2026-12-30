@@ -10359,10 +10359,32 @@
             "document_id": 5913690738436087084,
             "github_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/musics/471_saidaWan_Don-t-Cry_Kamkar-Ensemble_20261226-1416.m4a.opus",
             "cover_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/covers/471.jpg"
+        },
+        "472": {
+            "id": "472",
+            "title": "یادەکانت",
+            "performer": "Adnan Karim",
+            "duration": 298,
+            "date": "20261227-1930",
+            "author_name": "Mohsen",
+            "channel": {
+                "id": 1917238138,
+                "username": "saidaWan",
+                "name": "سەیدەوان"
+            },
+            "msg_id": "699",
+            "message": "یادەکانت پشکۆن، بڵێسەی ئاگرن\nنامەکانت بێ هاوسەرن،\nوەک وێنەکەت سەوداسەرن\n\nعەدنان کەریم",
+            "filename": "472_saidaWan_Adnan-Karim_20261227-1930.mp3",
+            "mime_type": "audio/mpeg",
+            "edit_date": "20261227-1933",
+            "size": 13,
+            "document_id": 5875112624923877205,
+            "github_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/musics/472_saidaWan_Adnan-Karim_20261227-1930.mp3.opus",
+            "cover_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/covers/472.jpg"
         }
     },
     "general_info": {
-        "total_duration": 144965,
-        "last_downloaded_internal_id": 471
+        "total_duration": 145263,
+        "last_downloaded_internal_id": 472
     }
 }
