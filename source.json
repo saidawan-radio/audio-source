@@ -10381,10 +10381,32 @@
             "document_id": 5875112624923877205,
             "github_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/musics/472_saidaWan_Adnan-Karim_20261227-1930.mp3.opus",
             "cover_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/covers/472.jpg"
+        },
+        "473": {
+            "id": "473",
+            "title": "ڕۆحم لە ڕێت داناوە",
+            "performer": "Shahram Mansori",
+            "duration": 187,
+            "date": "20261230-1207",
+            "author_name": "Amin Kareshi",
+            "channel": {
+                "id": 1917238138,
+                "username": "saidaWan",
+                "name": "سەیدەوان"
+            },
+            "msg_id": "700",
+            "message": "",
+            "filename": "473_saidaWan_Shahram-Mansori_20261230-1207.mp3",
+            "mime_type": "audio/mpeg",
+            "edit_date": "20261230-1641",
+            "size": 8,
+            "document_id": 5884068598103679903,
+            "github_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/musics/473_saidaWan_Shahram-Mansori_20261230-1207.mp3.opus",
+            "cover_url": "https://raw.githubusercontent.com/saidawan-radio/pocket06/master/covers/473.jpg"
         }
     },
     "general_info": {
-        "total_duration": 145263,
-        "last_downloaded_internal_id": 472
+        "total_duration": 145450,
+        "last_downloaded_internal_id": 473
     }
 }
